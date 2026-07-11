@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aitrainingplan.app | Custom AI Training Data</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        // Deep navy accents tailored for a sleek, professional brand identity
+                        navy: {
+                            400: '#60a5fa',
+                            600: '#2563eb',
+                            800: '#1e3a8a',
+                            900: '#172554', // Rich deep navy 
+                            950: '#08122c',
+                        },
+                        dark: {
+                            800: '#1e293b',
+                            900: '#0f172a',
+                            950: '#020617', // Pitch slate for high contrast
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-dark-950 text-slate-400 font-sans antialiased selection:bg-navy-800 selection:text-white">
+
+    <header class="max-w-7xl mx-auto px-6 py-6 flex justify-between items-center border-b border-dark-800/50">
+        <div class="text-2xl font-bold text-white tracking-tight">
+            aitrainingplan<span class="text-navy-400">.app</span>
+        </div>
+        <a href="#get-started" class="text-sm font-semibold text-slate-300 hover:text-white transition-colors">Login</a>
+    </header>
+
+    <section class="max-w-7xl mx-auto px-6 pt-24 pb-32 text-center md:pt-32 md:pb-40">
+        <h1 class="text-5xl md:text-7xl font-extrabold text-white tracking-tight mb-6 leading-tight">
+            Custom AI Training Data <br class="hidden md:block" />
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-navy-400 to-navy-800">in Minutes</span>
+        </h1>
+        <p class="text-lg md:text-2xl max-w-3xl mx-auto text-slate-400 mb-10 leading-relaxed">
+            Replace manual scraping with intelligent automation. Build, format, and scale your high-quality datasets instantly to accelerate model deployment.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+            <button class="px-8 py-4 bg-navy-800 hover:bg-navy-900 text-white font-semibold rounded-lg shadow-lg shadow-navy-900/30 transition-all duration-300 border border-navy-600/50">
+                Get Started
+            </button>
+            <button class="px-8 py-4 bg-dark-900 hover:bg-dark-800 text-white font-semibold rounded-lg border border-slate-700 transition-all duration-300">
+                View Documentation
+            </button>
+        </div>
+    </section>
+
+    <section class="border-y border-dark-800/50 bg-dark-900/30 py-12">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-sm font-semibold uppercase tracking-widest text-slate-500 mb-8">Trusted by innovative AI teams</p>
+            <div class="flex flex-wrap justify-center items-center gap-10 md:gap-20 opacity-50 grayscale">
+                <div class="text-xl font-bold text-slate-300 flex items-center gap-2">
+                    <div class="w-6 h-6 rounded bg-slate-300"></div> TechCorp
+                </div>
+                <div class="text-xl font-bold text-slate-300 flex items-center gap-2">
+                    <div class="w-6 h-6 rounded-full bg-slate-300"></div> Synthetica
+                </div>
+                <div class="text-xl font-bold text-slate-300 flex items-center gap-2">
+                    <div class="w-6 h-6 rotate-45 bg-slate-300"></div> NexusAI
+                </div>
+                <div class="text-xl font-bold text-slate-300 flex items-center gap-2">
+                    <div class="w-6 h-6 rounded-tl-lg rounded-br-lg bg-slate-300"></div> DataFlow
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="max-w-7xl mx-auto px-6 py-24 md:py-32">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Engineered for Machine Learning</h2>
+            <p class="text-slate-400 max-w-2xl mx-auto">Everything you need to transform raw information into perfectly structured training sets without writing a single line of parsing logic.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-dark-900 border border-dark-800 p-8 rounded-2xl hover:border-navy-800 transition-colors duration-300 group">
+                <div class="w-12 h-12 bg-navy-950 rounded-lg border border-navy-800 flex items-center justify-center mb-6 group-hover:bg-navy-900 transition-colors">
+                    <svg class="w-6 h-6 text-navy-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">Automated Formatting</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    Instantly clean, normalize, and structure messy text from anywhere. Our pipeline automatically handles token limits, deduplication, and conversational mapping.
+                </p>
+            </div>
+
+            <div class="bg-dark-900 border border-dark-800 p-8 rounded-2xl hover:border-navy-800 transition-colors duration-300 group">
+                <div class="w-12 h-12 bg-navy-950 rounded-lg border border-navy-800 flex items-center justify-center mb-6 group-hover:bg-navy-900 transition-colors">
+                    <svg class="w-6 h-6 text-navy-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">JSONL Compliance</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    Export directly to OpenAI, Anthropic, or Hugging Face ready JSONL formats. Guaranteed schema validation ensures zero upload errors when fine-tuning.
+                </p>
+            </div>
+
+            <div class="bg-dark-900 border border-dark-800 p-8 rounded-2xl hover:border-navy-800 transition-colors duration-300 group">
+                <div class="w-12 h-12 bg-navy-950 rounded-lg border border-navy-800 flex items-center justify-center mb-6 group-hover:bg-navy-900 transition-colors">
+                    <svg class="w-6 h-6 text-navy-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">Scalable Datasets</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    Whether you need 100 rows for a quick test or 1,000,000 rows for an enterprise foundation model, our infrastructure scales with your data requirements.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="border-t border-dark-800 py-10 mt-10">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="text-slate-500 text-sm">
+                &copy; 2026 aitrainingplan.app. All rights reserved.
+            </div>
+            <div class="flex gap-6 text-sm text-slate-500">
+                <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
